@@ -16,6 +16,15 @@ Data layers on the compute continuum were built for pipelines. LLM agents are a 
 - **Completion as a service-level agreement.** The data layer, not the agent, decides when a task is done.
 - **Shared placement, the direction we are taking.** One locality and placement service will tell pipeline schedulers and agents where data are and where to move them. See [Onedata for LLM agents](onedata/OVERVIEW.md#onedata-for-llm-agents-the-spice-data-layer).
 
+## A thread through the work: verifying what LLM agents do
+
+Agents report success that may not be true, so our work puts the decision outside the agent, and checks the checker too.
+- **Completion decided by the service.** Execution-grounded service-level agreements on a live data federation (ICSOC 2026) · [PDF](onedata/papers/2026-icsoc-when-the-consumer-is-an-agent-execution-grounded-slas.pdf)
+- **Checking the checker.** What ontologies catch, and what they wrongly flag, when they judge LLM agents over knowledge graphs (arXiv 2026) · [PDF](agentic-ai-macf/papers/2026-arxiv-what-does-an-ontology-catch.pdf)
+- **Verify, Abstain, or Amplify.** A field guide from a year of running agent fleets (AGNTCon + MCPCon Europe 2026) · [Slides](agentic-ai-macf/papers/2026-agntcon-verify-abstain-amplify-slides.pdf)
+
+More in [Verifying what LLM agents do](agentic-ai-macf/OVERVIEW.md#verifying-what-llm-agents-do).
+
 ## Five building blocks
 
 | Building block | What it is | Read next |

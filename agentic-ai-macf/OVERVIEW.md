@@ -38,10 +38,48 @@ MACF is independent of the agent harness, the model and the coordination substra
 
 Claude Plan Composer is a companion setup for the step before a fleet starts work: producing the proposal, plan or specification for long-term, complex work by an agent or a fleet. It is an alternative to running such planning as a single agent workflow. It generates several plan variants in parallel, each through a different analytical lens, evaluates them and merges them dimension by dimension, keeping what each variant saw that the others missed.
 
+## Verifying what LLM agents do
+
+A fleet whose work no one reads line by line stays correct because something other than the agent that did the work checks it. Our work on this runs from a practitioner's field guide to two studies.
+
+**The field guide: *Verify, Abstain, or Amplify*** (AGNTCon + MCPCon Europe 2026; [slides](papers/2026-agntcon-verify-abstain-amplify-slides.pdf)). It distils a year of running agent fleets, inside the author's own domain and far outside it, from protein-function discovery to music and market analytics. It sets out three moves:
+- **Verify** where a machine check (an oracle) exists. A usable check must:
+  - name what would make the answer wrong;
+  - be readable by a machine;
+  - be able to fail;
+  - be independent of what produced the answer;
+  - stay out of the agent's reach;
+  - resolve before the decision is due;
+  - be cheap enough to run on every action.
+
+  For each condition that fails, the guide gives the way out.
+- **Abstain** where no check exists but a person knows. The agent writes the question down and routes it to the person who can answer it, in their words and their channel, and the work that does not depend on the answer carries on.
+- **Amplify** where only a person's judgement can decide, because "right" can be recognised only once the result exists. The agent shows the result, and the person accepts or rejects it.
+
+The guide also holds that in a fleet, structure beats rules:
+- main is protected, and every change is gated on the domain's own oracle;
+- the agent that did the work never merges it;
+- issues route questions to agents and people alike;
+- everything is in the record.
+
+MACF builds these in (see "Rules enforced by structure" above).
+
+**Study: completion decided by the service, not the agent** (ICSOC 2026; [PDF](../onedata/papers/2026-icsoc-when-the-consumer-is-an-agent-execution-grounded-slas.pdf)). On an eventually consistent data federation, an agent's report that a placement or a deletion is done is not evidence. An execution-grounded service-level agreement lets an independent monitor of the live service state decide, by a deadline, whether the task was completed.
+
+**Study: the checker must itself be checked** (arXiv 2026; [PDF](papers/2026-arxiv-what-does-an-ontology-catch.pdf)). LLM agents that answer questions over knowledge graphs are increasingly wrapped in checks derived from the graph's ontology, on the assumption that a formal schema makes a reliable judge.
+- **What it compares.** The study makes the checker itself the object of study. It compares curated, LLM-generated and data-derived ontologies, each used as prompt context, as a checker, or both. It runs them with open-weight and proprietary agents, on public graphs such as UniProt and on a large private graph.
+- **What it counts.** It accounts for the errors the checks catch and for the correct answers they wrongly flag, which can push an agent into "fixing" a right answer.
+- **What it finds:**
+  - a curated schema used as published can contradict its own data;
+  - on UniProt, the curated ontology flags more correct answers than an ontology derived from the data or one an LLM writes;
+  - on real agent answers, its flags are only marginally more precise than random flags.
+
+  A check has to be evaluated for the role of judge before it is trusted with it.
+
 ## Fit with recurring themes in European research and innovation
 
 - **Agentic AI and multi-agent systems:** coordination of many specialised agents, with identities, accountability and auditable records.
-- **Trustworthy and human-centric AI:** every agent action is attributable and reviewable, humans approve major decisions, and rules are enforced structurally.
+- **Trustworthy and human-centric AI:** every agent action is attributable and reviewable, humans approve major decisions, rules are enforced structurally, and agents' work is verified by checks outside the agent, which are themselves evaluated.
 - **AI for science and research productivity:** fleets that design, run and write up studies, with replication packages.
 - **AI for infrastructure and operations:** agents that provision and operate cloud and HPC resources for other agents, and fleets that develop, review, secure and deploy software.
 - **Open, interoperable AI tooling:** built on GitHub, MCP, A2A and OpenTelemetry, across harnesses and model vendors.

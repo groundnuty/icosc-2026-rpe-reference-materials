@@ -69,8 +69,16 @@ This glossary explains the terms behind AGH's work on engineering with fleets of
 *Read more:* [DR-021: OpenTelemetry instrumentation](https://github.com/groundnuty/macf/blob/main/design/decisions/DR-021-otel-instrumentation.md) · [DR-025: observable coordination substrate](https://github.com/groundnuty/macf/blob/main/design/decisions/DR-025-observable-coordination-substrate.md)
 
 **Ontology as checker**: using an ontology (a formal model of a domain's concepts and relations) and constraint rules to check what an agent proposes, for example a query against a knowledge graph, before or after it runs.
-*Why it matters here:* the poster lists ontologies as checkers of agents among AGH's agentic AI engineering topics, next to evaluation of agents across many models on live infrastructure.
+*Why it matters here:* our study measures what such checks catch and what they wrongly flag, for curated, LLM-generated and data-derived ontologies, and shows that the checker itself must be evaluated before it is trusted (CASE-STUDIES.md, case study 5).
 *Read more:* [W3C: OWL 2 overview](https://www.w3.org/TR/owl2-overview/) · [W3C: SHACL](https://www.w3.org/TR/shacl/) · [Wikipedia: Knowledge graph](https://en.wikipedia.org/wiki/Knowledge_graph)
+
+**Oracle** (verification oracle): a check outside the agent that returns the ground truth about whether a result is right, such as a test suite, a schema check, a reasoner or the observed state of a service.
+*Why it matters here:* agent fleets stay correct when every change is gated on an oracle the agent cannot edit; our field guide lists the conditions a usable oracle must meet.
+*Read more:* [Wikipedia: Test oracle](https://en.wikipedia.org/wiki/Test_oracle) · [Verify, Abstain, or Amplify (slides)](papers/2026-agntcon-verify-abstain-amplify-slides.pdf)
+
+**Verify, abstain, amplify**: three responses to an agent's result. Verify it with a machine check where one exists; abstain, routing the question to the person who can answer it, where no check exists; amplify, showing the result to a person whose judgement decides, where "right" can only be recognised once the result exists.
+*Why it matters here:* it is the field guide drawn from running our agent fleets, presented at AGNTCon + MCPCon Europe 2026.
+*Read more:* [Slides](papers/2026-agntcon-verify-abstain-amplify-slides.pdf) · [Programme entry](https://agntconmcpconeu26.sched.com/event/2RB9f)
 
 **Plan composition**: generating several candidate plans for a task, each from a different analytical lens, and merging them into one plan per quality dimension, or cataloguing their ideas without merging.
 *Why it matters here:* Claude Plan Composer implements it with generate, merge and preserve strategies to produce the proposals, plans and specifications that an agent or a fleet then carries out.
