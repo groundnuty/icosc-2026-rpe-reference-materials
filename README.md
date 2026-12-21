@@ -29,7 +29,7 @@ More in [Verifying what LLM agents do](agentic-ai-macf/OVERVIEW.md#verifying-wha
 
 | Building block | What it is | Read next |
 |---|---|---|
-| **Onedata** | Federated data management: one namespace over storage owned by many organisations, reached through POSIX, S3, REST, Python and MCP. In production in EGI and EOSC; the data layer of EOSC Node Poland and SPICE. | [Overview](onedata/OVERVIEW.md) · [Case studies](onedata/CASE-STUDIES.md) · [Glossary](onedata/GLOSSARY.md) · [Papers](onedata/BIBLIOGRAPHY.md) |
+| **Onedata** | Federated data management: one namespace over storage owned by many organisations, reached through POSIX, S3, REST, Python and MCP. In production (TRL 9) in EGI and EOSC; the data layer of EOSC Node Poland and SPICE. | [Overview](onedata/OVERVIEW.md) · [Case studies](onedata/CASE-STUDIES.md) · [Glossary](onedata/GLOSSARY.md) · [Papers](onedata/BIBLIOGRAPHY.md) |
 | **ACK Cyfronet AGH** | The longest-operating supercomputing centre in Poland. It offers GPU supercomputers that train Polish LLMs, the Gaia EuroHPC AI Factory, hosted LLMs, and cloud and storage, and it runs EOSC Node Poland's operations. | [Overview](cyfronet/OVERVIEW.md) · [Case studies](cyfronet/CASE-STUDIES.md) · [Glossary](cyfronet/GLOSSARY.md) |
 | **Runtime prediction and digital twins** | A learned runtime predictor in the job broker of CERN's ALICE Grid. Predictors and a simulator for task placement on the continuum. Digital twins of pipeline execution. | [Overview](prediction-digital-twins/OVERVIEW.md) · [Case studies](prediction-digital-twins/CASE-STUDIES.md) · [Glossary](prediction-digital-twins/GLOSSARY.md) · [Papers](prediction-digital-twins/BIBLIOGRAPHY.md) |
 | **HyperFlow workflows** | An open-source workflow engine, developed since 2012, for Kubernetes, clouds and serverless platforms. With it, LLM agents turn research questions into running workflows. | [Overview](workflows-hyperflow/OVERVIEW.md) · [Case studies](workflows-hyperflow/CASE-STUDIES.md) · [Glossary](workflows-hyperflow/GLOSSARY.md) · [Papers](workflows-hyperflow/BIBLIOGRAPHY.md) |
@@ -63,6 +63,10 @@ More in [Verifying what LLM agents do](agentic-ai-macf/OVERVIEW.md#verifying-wha
 - *Verify, Abstain, or Amplify: A Field Guide to Confidently-Wrong Agents*, AGNTCon + MCPCon Europe 2026 (talk) · [Slides](agentic-ai-macf/papers/2026-agntcon-verify-abstain-amplify-slides.pdf)
 
 Each folder's `BIBLIOGRAPHY.md` lists the rest, including the wider group's papers. Figures that change over time are not copied here; the files link to where they live.
+
+## Team
+
+Prof. Renata G. Słota, Prof. Bartosz Baliś and Dr Michał Orzechowski (AGH University of Krakow), with ACK Cyfronet AGH and its Onedata team. Competencies, application domains, European project track record and technology readiness: [`TEAM.md`](TEAM.md).
 
 ## Contact
 

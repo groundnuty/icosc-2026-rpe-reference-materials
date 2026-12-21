@@ -2,9 +2,9 @@
 
 ---
 
-## 1. The ALICE Grid job broker at CERN (in production since 2026)
+## 1. The ALICE Grid job broker at CERN (in production since August 2026)
 
-**Context.** ALICE is one of the large experiments at the CERN Large Hadron Collider. Its Grid, run with the JAliEn middleware, sends jobs to computing sites around the world; a central job broker matches waiting jobs to free slots on worker nodes. AGH University of Krakow works with the ALICE Grid team on job-runtime prediction, with published results on ALICE Grid jobs since 2023, and on monitoring data (see `../onedata/CASE-STUDIES.md`, case study 7).
+**Context.** ALICE is one of the large experiments at the CERN Large Hadron Collider. Its Grid, run with the JAliEn middleware, sends jobs to computing sites around the world; a central job broker matches waiting jobs to free slots on worker nodes. AGH University of Krakow has worked with the ALICE Grid team on job-runtime prediction since 2022, with published results on ALICE Grid jobs since 2023, funded by the Polish Ministry of Science programme supporting Polish research teams in international research infrastructure projects; Bartosz Baliś leads the team. The group also works with ALICE on monitoring data (see `../onedata/CASE-STUDIES.md`, case study 7). The predictor runs in production in the JAliEn job broker (TRL 7 to 9).
 
 **What our technology does.** Each job carries a hand-set time limit, and the broker admits a job to a slot only if that limit fits the time left on the slot. Our learned predictor estimates the job's actual runtime at brokering time, and the broker uses the prediction to fit jobs into the time left on each node. Models are trained on job traces streamed from ALICE monitoring into infrastructure at Cyfronet, with separate models for production and analysis jobs; meta-learning lets them adapt to new kinds of jobs without retraining from scratch. The predictor runs as a REST service the broker calls, with fast GPU-based inference. AGH integrated it into the JAliEn job broker in stages: shadow mode on production data first, then predictions on the broker's critical path, with feedback from production used to improve the models.
 

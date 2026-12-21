@@ -10,7 +10,8 @@ This repository describes five technologies from AGH University of Krakow and AC
    - `CASE-STUDIES.md`: the projects and studies where it was used and what it did there; this is the evidence;
    - `GLOSSARY.md`: the surrounding concepts, standards, systems, projects and organisations, each with links to read further;
    - `BIBLIOGRAPHY.md` and `papers/`: full texts of our papers (author versions) and open-access copies of the wider group's papers and slides, with citations, DOIs and open links; papers without an open copy are listed with their DOI.
-3. `ICSOC-2026-poster.pdf`: the poster all of this started from.
+3. `TEAM.md`: the team, its competencies, application domains, European projects and technology readiness.
+4. `ICSOC-2026-poster.pdf`: the poster all of this started from.
 
 ## Conventions
 

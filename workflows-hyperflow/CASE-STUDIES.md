@@ -25,7 +25,30 @@
 
 ---
 
-## 3. Hybrid-cloud workflows with transparent data access and cloud bursting (2019 to 2021)
+## 3. Execution services for a groundwater-modelling platform: WATERLINE (CHIST-ERA, 2021 to 2024)
+
+**Context.** WATERLINE is a CHIST-ERA project under the call topic Novel Computational Approaches for Environmental Sustainability. It started in March 2021 for 36 months. It estimates hydrological states with high spatial detail, such as soil moisture, groundwater levels and recharge, stream discharge and evapotranspiration, and delivers them through a web platform for water-resource management.
+
+**What HyperFlow does.** Our group led the work package on execution services. HyperFlow-based execution serves HMSE, the project's cloud platform for coupled groundwater models.
+
+**Read more.**
+- https://www.chistera.eu/projects/waterline
+
+---
+
+## 4. Platform observability for in silico medicine: In Silico World (Horizon 2020, 2021 to 2025)
+
+**Context.** In Silico World is a Horizon 2020 project on lowering the barriers to the adoption of in silico trials.
+
+**What our group does.** Our group led the task on platform observability: making the execution of the platform's scientific applications measurable end to end. Our approach to observability of scientific applications covers application metrics, distributed tracing, and analysis in data frames and Jupyter notebooks. It is described in the preprint *Towards observability of scientific applications*, evaluated on medical pipelines on an HPC cluster.
+
+**Read more.**
+- https://insilico.world and https://cordis.europa.eu/project/id/101016503
+- The preprint: [PDF](../prediction-digital-twins/papers/2024-arxiv-towards-observability-of-scientific-applications.pdf)
+
+---
+
+## 5. Hybrid-cloud workflows with transparent data access and cloud bursting (2019 to 2021)
 
 **Context.** The 2019 paper was co-financed by the eXtreme DataCloud and EOSC-hub projects.
 
@@ -40,7 +63,7 @@
 
 ---
 
-## 4. Reproducible workflows on Kubernetes-managed container clouds (2020)
+## 6. Reproducible workflows on Kubernetes-managed container clouds (2020)
 
 **What HyperFlow does.** HyperFlow conserves everything needed to repeat a workflow experiment: the procedure, the data, the execution environment and the deployment, packaged as an Experiment Digital Object and published on Zenodo. This supports repetition, replication and "smart reuse": replaying parts of a run and re-executing only what changed. Evaluated with a genomics workflow.
 
@@ -51,7 +74,7 @@
 
 ---
 
-## 5. Serverless and container-service execution
+## 7. Serverless and container-service execution
 
 **What HyperFlow does.** Dedicated executors run workflow tasks as AWS Lambda functions, on AWS Fargate and on Google Cloud Run, so a workflow can use function-as-a-service and container-as-a-service platforms without a standing cluster. Our group also studies serverless execution of scientific software, for example the STAR sequence aligner (CCGrid 2025).
 
@@ -63,7 +86,7 @@
 
 ---
 
-## 6. Bridging HPC and cloud in PaaSage (FP7)
+## 8. Bridging HPC and cloud in PaaSage (FP7)
 
 **Context.** PaaSage, a 7th Framework Programme project on model-based deployment of applications across clouds.
 
@@ -75,7 +98,7 @@
 
 ---
 
-## 7. Ported workflows: what HyperFlow has run
+## 9. Ported workflows: what HyperFlow has run
 
 Public ports in the hyperflow-wms organisation show the range of workloads the engine runs: 1000 Genomes and SoyKB (genomics), Montage and Montage v2 (astronomy), HECIL (ported from Makeflow), KINC and Vina, plus a converter for Pegasus workflows.
 
