@@ -15,7 +15,7 @@ Papers, a preprint, talk slides and a replication package from our agentic AI en
 - **Local PDF:** [2026-arxiv-what-does-an-ontology-catch.pdf](papers/2026-arxiv-what-does-an-ontology-catch.pdf) (13 pages)
 - **arXiv:** https://arxiv.org/abs/2610.37809
 - **Version:** arXiv v1 (27 October 2026).
-- **Contribution:** Studies the ontology-derived checker itself: how curated, LLM-generated and data-derived ontologies trade caught errors against false alarms when they judge the answers of LLM agents over knowledge graphs, including UniProt.
+- **Contribution:** Evaluates curated, LLM-generated and data-derived ontologies as checkers of LLM agents that answer questions over knowledge graphs.
 
 ### 3. Verify, Abstain, or Amplify: A Field Guide to Confidently-Wrong Agents
 

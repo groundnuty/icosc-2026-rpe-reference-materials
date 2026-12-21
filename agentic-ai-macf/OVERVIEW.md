@@ -40,7 +40,7 @@ Claude Plan Composer is a companion setup for the step before a fleet starts wor
 
 ## Verifying what LLM agents do
 
-A fleet whose work no one reads line by line stays correct because something other than the agent that did the work checks it. Our work on this runs from a practitioner's field guide to two studies.
+A fleet whose work no one reads line by line stays correct because something other than the agent that did the work checks it. Our work on this runs from a practitioner's field guide to the checks we build into fleets.
 
 **The field guide: *Verify, Abstain, or Amplify*** (AGNTCon + MCPCon Europe 2026; [slides](papers/2026-agntcon-verify-abstain-amplify-slides.pdf)). It distils a year of running agent fleets, inside the author's own domain and far outside it, from protein-function discovery to music and market analytics. It sets out three moves:
 - **Verify** where a machine check (an oracle) exists. A usable check must:
@@ -66,15 +66,7 @@ MACF builds these in (see "Rules enforced by structure" above).
 
 **Study: completion decided by the service, not the agent** (ICSOC 2026; [PDF](../onedata/papers/2026-icsoc-when-the-consumer-is-an-agent-execution-grounded-slas.pdf)). On an eventually consistent data federation, an agent's report that a placement or a deletion is done is not evidence. An execution-grounded service-level agreement lets an independent monitor of the live service state decide, by a deadline, whether the task was completed.
 
-**Study: the checker must itself be checked** (arXiv 2026; [PDF](papers/2026-arxiv-what-does-an-ontology-catch.pdf)). LLM agents that answer questions over knowledge graphs are increasingly wrapped in checks derived from the graph's ontology, on the assumption that a formal schema makes a reliable judge.
-- **What it compares.** The study makes the checker itself the object of study. It compares curated, LLM-generated and data-derived ontologies, each used as prompt context, as a checker, or both. It runs them with open-weight and proprietary agents, on public graphs such as UniProt and on a large private graph.
-- **What it counts.** It accounts for the errors the checks catch and for the correct answers they wrongly flag, which can push an agent into "fixing" a right answer.
-- **What it finds:**
-  - a curated schema used as published can contradict its own data;
-  - on UniProt, the curated ontology flags more correct answers than an ontology derived from the data or one an LLM writes;
-  - on real agent answers, its flags are only marginally more precise than random flags.
-
-  A check has to be evaluated for the role of judge before it is trusted with it.
+**Verification with ontologies and knowledge graphs, for reproducible science.** Our fleets check what agents produce against the formal knowledge of a domain: its ontologies and knowledge graphs. A result that contradicts what the domain already holds is caught by a machine, so no domain expert has to read every step. We build this into fleets that carry out research in particular domains, with reproducible science as the goal, and further studies take it to domains such as microbiology. A checker can itself be wrong, so we evaluate the checks too: our first study compares curated, LLM-generated and data-derived ontologies as checkers of agents that query knowledge graphs ([preprint](papers/2026-arxiv-what-does-an-ontology-catch.pdf)).
 
 ## Fit with recurring themes in European research and innovation
 

@@ -16,7 +16,7 @@ We design and study systems for large-scale scientific computing and data manage
 - **Scientific workflow management with HyperFlow** (open source): running and scaling workflows on Kubernetes clusters, clouds and serverless (FaaS) platforms. See [`workflows-hyperflow/`](workflows-hyperflow/OVERVIEW.md).
 - **Federated data management with Onedata** (TRL 9): independently operated storage sites exposed as one data service, with transparent data access for workflows and data pipelines across clouds and HPC centres. See [`onedata/`](onedata/OVERVIEW.md).
 - **AI agents for scientific computing.** LLM agents turn research questions into workflows, supervise their execution, and find, read and place data through Model Context Protocol (MCP) services. Quality gates guard every step from question to result, so that only correct results reach the researcher.
-- **Assurance for AI agents.** In our service-level agreements, an independent verifier checks the actual service state before a task counts as done, and routes recovery to the agent or the service. We also study what such checks catch and what they wrongly flag. See [Verifying what LLM agents do](agentic-ai-macf/OVERVIEW.md#verifying-what-llm-agents-do).
+- **Assurance for AI agents.** In our service-level agreements, an independent verifier checks the actual service state before a task counts as done, and routes recovery to the agent or the service. We also verify agents' results against ontologies and knowledge graphs, for reproducible science in particular domains such as microbiology. See [Verifying what LLM agents do](agentic-ai-macf/OVERVIEW.md#verifying-what-llm-agents-do).
 - **Agentic AI engineering.** Fleets of specialised LLM agents that divide complex work by specialisation. See [`agentic-ai-macf/`](agentic-ai-macf/OVERVIEW.md).
 - **AI in medicine.**
   - We extract structured data from clinical text with open-weight LLMs run on premises, so patient data stay in the hospital.
@@ -33,7 +33,7 @@ We design and study systems for large-scale scientific computing and data manage
 2. Workflow execution on Kubernetes and serverless platforms
 3. Federated data management (Onedata)
 4. LLM agents for scientific workflows
-5. Service-level agreements and runtime verification for AI agents
+5. Verification of AI agents (service-level agreements, ontologies, knowledge graphs)
 6. Job runtime prediction
 7. Performance modelling of distributed systems
 8. Digital twins of distributed computing systems

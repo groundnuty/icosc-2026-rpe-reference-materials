@@ -59,26 +59,13 @@ MACF's evidence is what its fleets produced. In 2026 the research studies of our
 
 ---
 
-## 5. Checking the checker: ontologies as judges of LLM agents over knowledge graphs (2026)
+## 5. Verifying agents with ontologies: a first study (2026)
 
 **Fleet.** A research fleet of code, science and writing agents.
 
-**What the agents did.** The fleet designed and ran a study of ontology-derived checks on LLM agents that answer questions over knowledge graphs by writing SPARQL queries.
-- **Ontologies compared:** curated, LLM-generated and data-derived.
-- **How each was used:** as prompt context, as a checker that sends a flagged answer back for one retry, or both.
-- **Agents and graphs:** open-weight and proprietary agents, on public knowledge graphs, among them UniProt, and on a large private graph.
-- **What was counted:** both the errors the checks catch and the correct answers they wrongly flag, which can push an agent into "fixing" a right answer.
+**What the agents did.** The fleet designed, ran and wrote up a study of ontologies as checkers of LLM agents that answer questions over knowledge graphs. It compared ontologies of different origins (curated, LLM-generated and derived from the data), used as context for the agent, as a check on its answers, or both.
 
-The fleet then wrote the study up.
-
-**Outcome.** *What Does an Ontology Catch? Curated, LLM-Generated and Data-Derived Ontologies as Checkers of LLM Agents over Knowledge Graphs*, preprint on arXiv. Its findings:
-- each ontology source trades caught errors against false alarms;
-- a curated schema used as published can contradict its own data;
-- structural checks miss certain kinds of error;
-- on UniProt, the curated ontology flags more correct answers than a data-derived or LLM-written ontology;
-- on real agent answers, the curated ontology's flags are only marginally more precise than random flags.
-
-The study gives a method to measure whether a formal check helps an agent more than it harms it. Any system that puts ontologies, schemas or knowledge graphs between an AI agent and its users needs exactly that evidence.
+**Outcome.** *What Does an Ontology Catch? Curated, LLM-Generated and Data-Derived Ontologies as Checkers of LLM Agents over Knowledge Graphs*, preprint on arXiv. It is the first of a line of studies on verifying agents' results against ontologies and knowledge graphs, for reproducible science in particular domains such as microbiology.
 
 **Read more.**
 - The preprint: [PDF](papers/2026-arxiv-what-does-an-ontology-catch.pdf); https://arxiv.org/abs/2610.37809
